@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x9463bfb42bfd4adf"
+      "hash": "0xb4f590da87f82193"
     }
   ],
   "claude": {
@@ -34,7 +34,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0x81aaee5cc06c02bc"
+      "hash": "0x22a65475f70b7d9b"
     },
     {
       "path": "doc/de/guides/scripts-guide.md",

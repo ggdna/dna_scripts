@@ -13,5 +13,5 @@ build
 .gg/publish_state.json
 
 # dna_scripts
-/doc/*/guides/
+/doc/
 /scripts/
